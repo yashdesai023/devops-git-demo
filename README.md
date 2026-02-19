@@ -98,6 +98,7 @@ See the `docs/` directory for detailed documentation:
 - `GIT_WORKFLOW.md`: Complete Git workflow explanation
 - `TASKS.md`: Task completion checklist
 
-## License
+## Author
 
-This project is for educational purposes.
+Yash Desai
+
